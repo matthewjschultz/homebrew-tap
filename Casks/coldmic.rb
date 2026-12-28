@@ -1,6 +1,6 @@
 cask "coldmic" do
   version "1.0"
-  sha256 "5e83c3e118800597e1b7aa90816ce7c05cb246950643eefc68bb03bbacef3bbc"
+  sha256 "1a72bf296762d40dc5a6cd48698530dc0d55f837898141f669f0bb520a008c1a"
 
   url "https://coldmic.app/releases/ColdMic-#{version}.dmg"
   name "ColdMic"
