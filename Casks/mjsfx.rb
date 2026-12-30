@@ -1,6 +1,6 @@
 cask "mjsfx" do
-  version "2.02"
-  sha256 "5831448355d7224ff3d25f8e4ec84ed2da76f7e8bf4e7f106a5f3f2878071598"
+  version "2.03"
+  sha256 "d5f2f587a059f10c1dcf6b4e784983afded6adf22fcbfa7ab5fbb60d4087b235"
 
   url "https://mjsfx.app/releases/MJSFX-#{version}.dmg"
   name "MJSFX"
